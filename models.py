@@ -6,3 +6,6 @@ class Account:
 
     def __str__(self):
         return f"{self._owner}: {self._balance} {self._currency}"
+
+    def deposit(self, amount):
+        pass
