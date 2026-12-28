@@ -10,3 +10,4 @@ class Account:
     def deposit(self, amount):
         if amount <= 0:
             raise ValueError("amount must be positive")
+        self._balance += amount
