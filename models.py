@@ -8,6 +8,7 @@ class Account:
         return f"{self._owner}: {self._balance} {self._currency}"
 
     def deposit(self, amount):
+        """Add a positive amount to the balance."""
         if amount <= 0:
             raise ValueError("amount must be positive")
         self._balance += amount
